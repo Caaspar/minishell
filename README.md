@@ -40,3 +40,5 @@ make
 ref:
 [Shell Operation](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/html_node/Shell-Operation.html), 
 [Exit Status](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/html_node/Exit-Status.html)
+
+Projet réalisé en collaboration avec : [Yifan Miao](https://github.com/IvanMiao)
